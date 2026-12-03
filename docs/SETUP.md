@@ -63,8 +63,7 @@ clinic-booking-app/
 │   ├── dao/              # Data access (Appointment, User, etc.)
 │   ├── model/            # Domain models
 │   ├── service/          # Auth, Tracking, email, NotificationScheduler
-│   ├── view/             # UI (Navigator, booking, reminders, notification, ui)
-│   └── database/         # Legacy DB helper (primary: app.DB)
+│   └── view/             # UI (Navigator, booking, reminders, notification, ui)
 ├── src/main/resources/   # FXML, CSS, email templates
 ├── docs/                 # SETUP, ARCHITECTURE
 ├── pom.xml               # Maven build; mainClass: app.Main

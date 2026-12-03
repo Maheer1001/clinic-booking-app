@@ -1,6 +1,6 @@
 # Clinician / staff login: plan
 
-Status: planned, not started. Build after the UI, bug-fix and UX work on `fix/reminders-email-qa`.
+Status: done. Built on `fix/reminders-email-qa` and merged in PR #1 (2026-11-23); the README describes the staff side as shipped.
 
 ## Decisions (owner, 2026-11-22)
 - **Staff sign-up needs a clinic code.** Staff register themselves but must enter their clinic's unique staff code to prove they work there; for this demo the codes are simply `clinic1`, `clinic2`, ... The code decides which clinic the account is tied to. Store codes hashed in a `"ClinicStaffCode"` table (or column on `"Clinic"`) so they can be rotated later.

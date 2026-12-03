@@ -15,7 +15,7 @@
 
 Key resource folders:
 
-- `src/main/resources/fxml/` – `login.fxml`, `signup.fxml`, `home.fxml`, each bound to a controller in `controller.*`.
+- `src/main/resources/fxml/` – `login.fxml`, `signup.fxml`, `password-reset.fxml`, `terms.fxml`, `privacy.fxml`, each bound to a controller in `controller.*`.
 - `src/main/resources/email-templates/` – `layout.html` (wrapper) and one content template per email type (`booking-confirmation`, `appointment-reminder`, etc.).
 - `src/main/resources/css/` – `app.css`, which is applied both to FXML scenes and Java-built views.
 
@@ -48,7 +48,7 @@ app.Main (main class in pom.xml)
 | **service** | Business logic, auth, email, scheduling | `AuthService`, `BookingService`, `TrackingService`, `NotificationScheduler`, `service.email.*` |
 | **view** | All in-app UI (no FXML) | `Navigator`, `MainView`, `Home`, booking views, `view.reminders.*`, `view.notification.*`, `view.ui.UI` |
 
-- **FXML** (login, signup, home) live under `src/main/resources/fxml/` and are loaded by controllers.
+- **FXML** (login, sign-up, password reset, terms, privacy) live under `src/main/resources/fxml/` and are loaded by controllers.
 - **In-app screens** (Booking, Tracking, Reminders) are built in Java via `view.*` and `view.ui.UI`, not FXML.
 
 ---
